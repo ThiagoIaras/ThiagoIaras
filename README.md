@@ -1,16 +1,20 @@
-## Hi there 👋
+👋 Olá, eu sou o Thiago Iaras
 
-<!--
-**ThiagoIaras/ThiagoIaras** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante iniciando na área de programação
+💻 Explorando o mundo do desenvolvimento e aprendendo algo novo todos os dias
 
-Here are some ideas to get you started:
+🚀 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Atualmente estudando lógica de programação e desenvolvimento web
+📚 Em constante aprendizado
+🎯 Objetivo: evoluir como desenvolvedor e construir projetos reais
+🛠️ Tecnologias em aprendizado.
+
+
+
+📫 Contato
+Em breve...
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ThiagoIaras&repo=SPOPFDS&theme=dark&hide_border=true&bg_color=00000000" />
+</p>
